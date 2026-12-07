@@ -84,7 +84,8 @@ int main(int argc, char *argv[]) {
             menu_dims.lines,
             menu_dims.cols,
             menu_dims.begin_y,
-            menu_dims.begin_x);
+            menu_dims.begin_x
+            );
     keypad(menu_window, TRUE);
 
     getmaxyx(menu_window, menu_win_max_y, menu_win_max_x);  // Get size of main menu window

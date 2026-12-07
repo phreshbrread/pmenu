@@ -13,14 +13,14 @@
         default = pmenu;
       };
 
-      devShells.${system}.default = pkgs.mkShell {
-        # Grab dependencies from package.nix
-        inputsFrom = [ self.packages.${system}.pmenu ];
+      #devShells.${system}.default = pkgs.mkShell {
+      #  # Grab dependencies from package.nix
+      #  inputsFrom = [ self.packages.${system}.pmenu ];
 
-        # Extra tools just for dev environment
-        nativeBuildInputs = with pkgs; [
-          gdb
-        ];
-      };
+      #  # Extra tools just for dev environment
+      #  nativeBuildInputs = with pkgs; [
+      #    gdb
+      #  ];
+      #};
     };
 }
