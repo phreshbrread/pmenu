@@ -14,7 +14,7 @@ stdenv.mkDerivation (finalAttrs: {
     owner = "phreshbrread";
     repo  = "pmenu";
     rev   = "v${finalAttrs.version}";
-    hash  = "sha256-autWVZf0ZZujtYIehHq8k4XywlU/fKuKMp5CLqwNJRE=";
+    hash  = "sha256-W64hvhtdqfoEk5mJSWCk1LHlrLSHTRTc4U1rwrUP1mo=";
   };
 
   nativeBuildInputs = [
